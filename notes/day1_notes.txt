@@ -1,0 +1,9 @@
+pwd = abhi kaha hu
+ls = folder ki list ( ls - l detail ke sath)
+mkdir = folder banao
+cd = folder me jao ( cd.. = wapas)
+cp a b = copy
+mv a b = move ya rename 
+cat = file dekho
+grep "word" file = file me word dhoondho
+> = file naye sire se likho, >> = neecho jodo

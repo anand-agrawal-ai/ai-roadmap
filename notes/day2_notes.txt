@@ -1,0 +1,7 @@
+git init = repo banao
+git status = kya badla hai
+git add = stage karo
+git commit -m "msg" = snapshot lo
+git log --oneline = history
+git branch name / git switch name = branch banao / badlo
+git merge name = branch ko jodo 

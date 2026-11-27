@@ -1,0 +1,9 @@
+input () = user se text leta hai (hamesha string)
+int() = text ko number banata hai
+if/elif/else = shart ke hisab se kaam
+while True + break = tab tak chalo jab tak break na aaye
+import random; random.randint (1, 20) = random number
+f"...{ x } ..." = text me variable daalna
+Indentation: if/elif/else ke andar 4 spaces, zaroori hai
+IndentationError = spaces galat ya chhoot gaye
+Binary search = beech ka number guess karo, 5 kosis me mil jata hai
