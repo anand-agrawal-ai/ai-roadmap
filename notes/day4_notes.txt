@@ -1,0 +1,8 @@
+def naam(a, b): = function banana (a, b input hain)
+return = function se jawab wapas dena
+Function ke andar 4 spaces indentation zaroori
+Function ek baar likho, baar baar use karo
+Float(input()) = decimal number lene ke liye
+Edge case = aisi galat ya khaas input jo program tod sakti hai (jaise 0 se bhaag)
+b == 0 check karke ZeroDivisionError se bachte hain
+== barabar check karta hai, = value rakhta hai
