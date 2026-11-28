@@ -1,0 +1,7 @@
+dictionary = key: value ki jodi, jaise{Ram: 80}
+d[key] = value se naya jodna ya badalna
+if key in d = check karna ki key hai ya nahi
+d.items() = key aur value dono ke liye loop
+lower() = sab chhote akshar, split() = text ki shabdon ki list
+strip(",.!?") = shabd ke aage-peeche se punctuation hatana
+Pattern: count[w] = count,get(w, 0) + 1 (chhota tareeka)
