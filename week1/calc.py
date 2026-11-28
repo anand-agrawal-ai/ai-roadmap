@@ -12,8 +12,11 @@ def bhaag(a, b):
         return "0 se bhaag nhi hota"
     return a/b
 
-print("1. Jodo 2. Ghatao  3. Guna  4. Bhaag")
-choice = input("Option chuno (1-4): ")
+def power(a, b):
+    return a ** b
+
+print("1. Jodo 2. Ghatao  3. Guna  4. Bhaag  5.power")
+choice = input("Option chuno (1-5): ")
 x = float(input("Pehla number: "))
 y = float(input("Doosra number: "))
 
@@ -25,6 +28,8 @@ elif choice == "3":
     print("jawab:", guna(x, y))
 elif choice == "4":
     print("jawab:", bhaag(x, y))
+elif choice == "5":
+    print("jawab:", power(x, y))
 else:
     print("galat option")
 
